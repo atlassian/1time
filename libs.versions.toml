@@ -3,7 +3,7 @@
 commonsCodec = "1.23.0"
 dokkaPlugin = "2.3.0"
 kotest = "6.2.7"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 ktlintPlugin = "14.2.0"
 kotlinxCoroutines = "1.11.0"
 mockk = "1.14.12"
