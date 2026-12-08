@@ -1,7 +1,7 @@
 [versions]
 
 commonsCodec = "1.23.0"
-dokkaPlugin = "2.3.0"
+dokkaPlugin = "2.3.1"
 kotest = "6.2.7"
 kotlin = "2.4.21"
 ktlintPlugin = "14.2.0"
