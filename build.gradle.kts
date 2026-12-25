@@ -77,6 +77,12 @@ tasks.named<JavaCompile>("compileTestJava") {
 }
 
 tasks {
+  jar {
+    manifest {
+      attributes["Automatic-Module-Name"] = "onetime"
+    }
+  }
+
   // This task is added by Gradle when we use java.withJavadocJar()
   named<Jar>("javadocJar") {
     from(dokkaGenerate)
@@ -84,6 +90,8 @@ tasks {
 
   test {
     useJUnitPlatform()
+    dependsOn(jar)
+    systemProperty("onetime.jar", jar.get().archiveFile.get().asFile.absolutePath)
   }
 
   publishing {
